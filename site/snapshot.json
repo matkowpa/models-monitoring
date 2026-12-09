@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "report": {
-    "generated_at": "2026-12-07T15:12:19.139827+01:00",
-    "date": "2026-12-07",
-    "weekday": "Monday",
+    "generated_at": "2026-12-09T18:21:35.595908+01:00",
+    "date": "2026-12-09",
+    "weekday": "Wednesday",
     "timezone": "Europe/Warsaw",
     "mode": "live",
     "title": "ClinePass Models Monitoring",
@@ -11,26 +11,26 @@
       "source": "recommended-models",
       "reason": null,
       "endpoint": "https://api.cline.bot/api/v1/ai/cline/recommended-models",
-      "model_count": 11
+      "model_count": 10
     },
     "narrative": {
-      "summary": "This is not the first run, and prior data exists. No catalog items were added or removed. No changes were recorded for observed blend, quality, or rate metrics.",
+      "summary": "Compared with the prior report, no catalog additions occurred. One catalog removal was recorded: `cline-pass/muse-spark-1.3-contributor`. No observed blend, quality, or rate changes were recorded.",
       "model": "cline-pass/deepseek-v4.1-flash-1017",
       "source": "narrative"
     },
     "rate_window": {
       "days": 30,
-      "end": "2026-12-07",
-      "start": "2026-11-08"
+      "end": "2026-12-09",
+      "start": "2026-11-10"
     },
     "money_scales": {
       "cost_usd": 100000000,
       "credit_usd": 1000000
     },
     "warnings": [
-      "the reference rate table was published 31 days ago (2026-11-06); catalog entries added since then have no fallback rate and are published without a price unless their own fit is estimable"
+      "the reference rate table was published 33 days ago (2026-11-06); catalog entries added since then have no fallback rate and are published without a price unless their own fit is estimable"
     ],
-    "previous_snapshot": "2026-12-04.json"
+    "previous_snapshot": "2026-12-07.json"
   },
   "account": {
     "user_id": "usr-01M0Z0Z010FD0Z4PV8ANKR8HSR",
@@ -85,17 +85,17 @@
         {
           "type": "five_hour",
           "percentUsed": 0,
-          "resetsAt": "2026-12-07T18:13:30.031875121Z"
+          "resetsAt": "2026-12-09T21:31:29.107109051Z"
         },
         {
           "type": "weekly",
           "percentUsed": 1,
-          "resetsAt": "2026-12-12T11:51:08.034467842Z"
+          "resetsAt": "2026-12-12T11:51:08.108912371Z"
         },
         {
           "type": "monthly",
           "percentUsed": 3,
-          "resetsAt": "2026-12-30T06:33:37.036948191Z"
+          "resetsAt": "2026-12-30T06:33:37.110790481Z"
         }
       ]
     },
@@ -110,24 +110,23 @@
     "unit": "per 1M tokens"
   },
   "observation": {
-    "rows_total": 8800,
+    "rows_total": 8200,
     "rows_dropped": 0,
-    "rows_in_window": 8612,
-    "pages": 44,
-    "rows_fetched": 8800,
+    "rows_in_window": 8152,
+    "pages": 41,
+    "rows_fetched": 8200,
     "paging_stopped_at_window_start": true,
     "account_id": "usr-01M0Z0Z010FD0Z4PV8ANKR8HSR",
     "fit_rejections": {
       "cline-pass/deepseek-v4-pro": "1 usable ClinePass rows in the window, minimum is 12",
       "cline-pass/glm-5.3": "1 usable ClinePass rows in the window, minimum is 12",
       "cline-pass/glm-5.3-flash": "9 usable ClinePass rows in the window, minimum is 12",
-      "cline-pass/muse-spark-1.3-contributor": "2 usable ClinePass rows in the window, minimum is 12",
-      "cline-pass/kimi-k3.1-pro": "1 usable ClinePass rows in the window, minimum is 12",
       "cline-pass/kimi-k3": "1 usable ClinePass rows in the window, minimum is 12",
+      "cline-pass/kimi-k3.1-pro": "1 usable ClinePass rows in the window, minimum is 12",
       "cline-pass/qwen3.8-max": "1 usable ClinePass rows in the window, minimum is 12",
       "cline-pass/minimax-m3.1-flash": "1 usable ClinePass rows in the window, minimum is 12"
     },
-    "aa_matches": 10,
+    "aa_matches": 9,
     "aa_carried": 0,
     "quality_evidence": {
       "cline-pass/deepseek-v4-pro": {
@@ -170,12 +169,12 @@
         "last_value": null,
         "revision_day": null
       },
-      "cline-pass/muse-spark-1.3-contributor": {
+      "cline-pass/kimi-k3": {
         "via": "exact",
-        "key": "muse-spark-1-3",
+        "key": "kimi-k3",
         "candidates": [],
         "carried_from": null,
-        "reason": null,
+        "reason": "absent-from-feed",
         "last_seen": null,
         "last_value": null,
         "revision_day": null
@@ -186,16 +185,6 @@
         "candidates": [],
         "carried_from": null,
         "reason": null,
-        "last_seen": null,
-        "last_value": null,
-        "revision_day": null
-      },
-      "cline-pass/kimi-k3": {
-        "via": "exact",
-        "key": "kimi-k3",
-        "candidates": [],
-        "carried_from": null,
-        "reason": "absent-from-feed",
         "last_seen": null,
         "last_value": null,
         "revision_day": null
@@ -249,9 +238,8 @@
       "cline-pass/deepseek-v4.1-flash-1017",
       "cline-pass/glm-5.3",
       "cline-pass/glm-5.3-flash",
-      "cline-pass/muse-spark-1.3-contributor",
-      "cline-pass/kimi-k3.1-pro",
       "cline-pass/kimi-k3",
+      "cline-pass/kimi-k3.1-pro",
       "cline-pass/qwen3.8-max",
       "cline-pass/minimax-m3.1-flash",
       "cline-free/nemotron-3.5-super-vl",
@@ -259,9 +247,9 @@
     ]
   },
   "stats": {
-    "discovered": 11,
-    "priced": 11,
-    "benchmarked": 10,
+    "discovered": 10,
+    "priced": 10,
+    "benchmarked": 9,
     "measured_rates": 1,
     "measured_credits_rates": 1,
     "free_models": 2,
@@ -276,28 +264,28 @@
       "cost_usd": 0.0,
       "free": true
     },
-    "quality_fresh": 10,
+    "quality_fresh": 9,
     "quality_carried": 0
   },
   "medians": {
-    "planning": 0.09328,
-    "execution": 0.1562
+    "planning": 0.1254,
+    "execution": 0.21780000000000002
   },
   "best_value": {
     "planning": {
-      "id": "cline-pass/muse-spark-1.3-contributor",
-      "name": "Meta: Muse Spark 1.3 Contributor",
-      "efficiency": 56.79,
-      "cost_usd": 0.006,
-      "quality": 37.0,
+      "id": "cline-pass/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "efficiency": 44.92,
+      "cost_usd": 0.0138,
+      "quality": 29.0,
       "basis": "highest_efficiency_pareto"
     },
     "execution": {
-      "id": "cline-pass/muse-spark-1.3-contributor",
-      "name": "Meta: Muse Spark 1.3 Contributor",
-      "efficiency": 68.96,
-      "cost_usd": 0.0098,
-      "quality": 37.0,
+      "id": "cline-pass/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "efficiency": 54.46,
+      "cost_usd": 0.024,
+      "quality": 29.0,
       "basis": "highest_efficiency_pareto"
     }
   },
@@ -327,7 +315,7 @@
           "planning"
         ],
         "cost": 0.0306,
-        "frontier": false
+        "frontier": true
       },
       {
         "id": "cline-pass/glm-5.3",
@@ -356,19 +344,6 @@
         "frontier": false
       },
       {
-        "id": "cline-pass/muse-spark-1.3-contributor",
-        "name": "Meta: Muse Spark 1.3 Contributor",
-        "family": "muse",
-        "quality": 37.0,
-        "free": false,
-        "profiles": [
-          "execution",
-          "planning"
-        ],
-        "cost": 0.0079,
-        "frontier": true
-      },
-      {
         "id": "cline-pass/kimi-k3.1-pro",
         "name": "MoonshotAI: Kimi K3.1 Pro",
         "family": "kimi",
@@ -392,7 +367,7 @@
           "planning"
         ],
         "cost": 0.22749999999999998,
-        "frontier": false
+        "frontier": true
       },
       {
         "id": "cline-pass/minimax-m3.1-flash",
@@ -405,7 +380,7 @@
           "planning"
         ],
         "cost": 0.0189,
-        "frontier": false
+        "frontier": true
       }
     ],
     "free_band": [
@@ -484,9 +459,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -507,7 +482,7 @@
         "coding_index_display_only": true,
         "aa_name": "DeepSeek V4 Pro 0813 (Max)",
         "aa_slug": "deepseek-v4-pro",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -515,8 +490,8 @@
         "execution": 0.1562
       },
       "efficiency": {
-        "planning": 23.0,
-        "execution": 23.0
+        "planning": 25.134488272444525,
+        "execution": 26.83687600459942
       },
       "pareto": {
         "planning": false,
@@ -551,32 +526,32 @@
         "input": {
           "usd_per_mtok": 0.3,
           "provenance": "measured-credits",
-          "window_start": "2026-11-08",
-          "window_end": "2026-12-07",
-          "rows": 8520,
+          "window_start": "2026-11-10",
+          "window_end": "2026-12-09",
+          "rows": 8071,
           "rms_residual_usd": 0.0,
           "median_relative_error": 1e-06,
-          "condition_number": 1.453
+          "condition_number": 1.443
         },
         "output": {
           "usd_per_mtok": 1.2,
           "provenance": "measured-credits",
-          "window_start": "2026-11-08",
-          "window_end": "2026-12-07",
-          "rows": 8520,
+          "window_start": "2026-11-10",
+          "window_end": "2026-12-09",
+          "rows": 8071,
           "rms_residual_usd": 0.0,
           "median_relative_error": 1e-06,
-          "condition_number": 1.453
+          "condition_number": 1.443
         },
         "cache_read": {
           "usd_per_mtok": 0.006,
           "provenance": "measured-credits",
-          "window_start": "2026-11-08",
-          "window_end": "2026-12-07",
-          "rows": 8520,
+          "window_start": "2026-11-10",
+          "window_end": "2026-12-09",
+          "rows": 8071,
           "rms_residual_usd": 0.0,
           "median_relative_error": 1e-06,
-          "condition_number": 1.453
+          "condition_number": 1.443
         },
         "cache_write": {
           "usd_per_mtok": 0.3,
@@ -592,18 +567,18 @@
             "output": 1.2,
             "cache_read": 0.006
           },
-          "rows": 8520,
-          "rows_in_window": 8568,
-          "dropped_rows": 48,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
+          "rows": 8071,
+          "rows_in_window": 8108,
+          "dropped_rows": 37,
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
           "change_point": null,
-          "condition_number": 1.453,
+          "condition_number": 1.443,
           "rms_residual_usd": 0.0,
           "allowed_rms_residual_usd": null,
           "median_relative_error": 1e-06,
-          "p90_relative_error": 3.6e-05,
+          "p90_relative_error": 3.7e-05,
           "total_reconciliation_error": 1e-06
         },
         "reference_source": {
@@ -619,18 +594,18 @@
             "output": 1.2,
             "cache_read": 0.006
           },
-          "rows": 8520,
-          "rows_in_window": 8568,
-          "dropped_rows": 48,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
+          "rows": 8071,
+          "rows_in_window": 8108,
+          "dropped_rows": 37,
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
           "change_point": null,
-          "condition_number": 1.453,
+          "condition_number": 1.443,
           "rms_residual_usd": 0.0,
           "allowed_rms_residual_usd": null,
           "median_relative_error": 1e-06,
-          "p90_relative_error": 3.6e-05,
+          "p90_relative_error": 3.7e-05,
           "total_reconciliation_error": 1e-06
         }
       },
@@ -640,7 +615,7 @@
         "coding_index_display_only": true,
         "aa_name": "DeepSeek V4.1 Flash 1017 (Max)",
         "aa_slug": "deepseek-v4-1-flash-1017",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -648,12 +623,12 @@
         "execution": 0.0384
       },
       "efficiency": {
-        "planning": 42.16266982074196,
-        "execution": 48.19372989936659
+        "planning": 44.29715809318648,
+        "execution": 52.030605903966006
       },
       "pareto": {
-        "planning": false,
-        "execution": false
+        "planning": true,
+        "execution": true
       },
       "blended_input_output_usd_per_mtok": 0.48,
       "observed_blended_usd_per_mtok": null,
@@ -716,9 +691,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -739,7 +714,7 @@
         "coding_index_display_only": true,
         "aa_name": "GLM-5.3 (Max)",
         "aa_slug": "glm-5-3",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -747,8 +722,8 @@
         "execution": 0.27940000000000004
       },
       "efficiency": {
-        "planning": 28.220523386494715,
-        "execution": 25.288499461860127
+        "planning": 30.35501165893924,
+        "execution": 29.12537546645955
       },
       "pareto": {
         "planning": false,
@@ -815,9 +790,9 @@
           "rows": 9,
           "rows_in_window": 9,
           "dropped_rows": 0,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -838,7 +813,7 @@
         "coding_index_display_only": true,
         "aa_name": "GLM-5.3-Flash (Max)",
         "aa_slug": "glm-5-3-flash",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -846,8 +821,8 @@
         "execution": 0.0285
       },
       "efficiency": {
-        "planning": 40.71747941712886,
-        "execution": 47.634885032719
+        "planning": 42.851967689573385,
+        "execution": 51.47176103731842
       },
       "pareto": {
         "planning": false,
@@ -860,205 +835,6 @@
       "quality_evidence": {
         "via": "exact",
         "key": "glm-5-3-flash",
-        "candidates": [],
-        "carried_from": null,
-        "reason": null,
-        "last_seen": null,
-        "last_value": null,
-        "revision_day": null
-      }
-    },
-    {
-      "id": "cline-pass/muse-spark-1.3-contributor",
-      "slug": "muse-spark-1.3-contributor",
-      "name": "Meta: Muse Spark 1.3 Contributor",
-      "catalog_name": "Muse Spark 1.3 Contributor",
-      "description": null,
-      "free": false,
-      "family": "muse",
-      "context_window": 1048576,
-      "openrouter_id": "meta/muse-spark-1.3-contributor",
-      "rates": {
-        "input": {
-          "usd_per_mtok": 0.1,
-          "provenance": "reference",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        },
-        "output": {
-          "usd_per_mtok": 0.2,
-          "provenance": "reference",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        },
-        "cache_read": {
-          "usd_per_mtok": 0.002,
-          "provenance": "reference",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        },
-        "cache_write": {
-          "usd_per_mtok": 0.1,
-          "provenance": "input-fallback",
-          "note": "usage rows do not report cache-write tokens and the reference table has no value, so cache write is charged at the input rate"
-        },
-        "catalog_free": false,
-        "fit": {
-          "status": "rejected",
-          "reason": "2 usable ClinePass rows in the window, minimum is 12",
-          "rates": {
-            "input": null,
-            "output": null,
-            "cache_read": null
-          },
-          "rows": 2,
-          "rows_in_window": 2,
-          "dropped_rows": 0,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
-          "change_point": null,
-          "condition_number": null,
-          "rms_residual_usd": null,
-          "allowed_rms_residual_usd": null,
-          "median_relative_error": null,
-          "p90_relative_error": null,
-          "total_reconciliation_error": null
-        },
-        "reference_source": {
-          "source_name": "Cline ClinePass reference pricing",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        }
-      },
-      "quality": {
-        "intelligence_index": 37.0,
-        "coding_index": null,
-        "coding_index_display_only": true,
-        "aa_name": "Muse Spark 1.3 (Max)",
-        "aa_slug": "muse-spark-1-3",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
-        "fresh": true
-      },
-      "cost_usd": {
-        "planning": 0.006,
-        "execution": 0.0098
-      },
-      "efficiency": {
-        "planning": 56.79266691352308,
-        "execution": 68.95575115221416
-      },
-      "pareto": {
-        "planning": true,
-        "execution": true
-      },
-      "blended_input_output_usd_per_mtok": 0.12000000000000002,
-      "observed_blended_usd_per_mtok": 0.48994,
-      "observed_rows": 2,
-      "priced": true,
-      "quality_evidence": {
-        "via": "exact",
-        "key": "muse-spark-1-3",
-        "candidates": [],
-        "carried_from": null,
-        "reason": null,
-        "last_seen": null,
-        "last_value": null,
-        "revision_day": null
-      }
-    },
-    {
-      "id": "cline-pass/kimi-k3.1-pro",
-      "slug": "kimi-k3.1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "catalog_name": "Kimi K3.1 Pro",
-      "description": "Frontier model from Moonshot AI for complex reasoning, coding, and agentic workflows",
-      "free": false,
-      "family": "kimi",
-      "context_window": 1048576,
-      "openrouter_id": "moonshotai/kimi-k3.1-pro",
-      "rates": {
-        "input": {
-          "usd_per_mtok": 2.0,
-          "provenance": "reference",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        },
-        "output": {
-          "usd_per_mtok": 10.0,
-          "provenance": "reference",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        },
-        "cache_read": {
-          "usd_per_mtok": 0.2,
-          "provenance": "reference",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        },
-        "cache_write": {
-          "usd_per_mtok": 2.0,
-          "provenance": "reference",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        },
-        "catalog_free": false,
-        "fit": {
-          "status": "rejected",
-          "reason": "1 usable ClinePass rows in the window, minimum is 12",
-          "rates": {
-            "input": null,
-            "output": null,
-            "cache_read": null
-          },
-          "rows": 1,
-          "rows_in_window": 1,
-          "dropped_rows": 0,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
-          "change_point": null,
-          "condition_number": null,
-          "rms_residual_usd": null,
-          "allowed_rms_residual_usd": null,
-          "median_relative_error": null,
-          "p90_relative_error": null,
-          "total_reconciliation_error": null
-        },
-        "reference_source": {
-          "source_name": "Cline ClinePass reference pricing",
-          "source_url": "https://docs.cline.bot/getting-started/clinepass",
-          "retrieved_at": "2026-11-06"
-        }
-      },
-      "quality": {
-        "intelligence_index": 47.0,
-        "coding_index": null,
-        "coding_index_display_only": true,
-        "aa_name": "Kimi K3.1 Pro",
-        "aa_slug": "kimi-k3-1-pro",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
-        "fresh": true
-      },
-      "cost_usd": {
-        "planning": 0.2,
-        "execution": 0.35
-      },
-      "efficiency": {
-        "planning": 41.49819846825523,
-        "execution": 37.68831625137831
-      },
-      "pareto": {
-        "planning": true,
-        "execution": true
-      },
-      "blended_input_output_usd_per_mtok": 3.6,
-      "observed_blended_usd_per_mtok": 9.759124,
-      "observed_rows": 1,
-      "priced": true,
-      "quality_evidence": {
-        "via": "exact",
-        "key": "kimi-k3.1-pro",
         "candidates": [],
         "carried_from": null,
         "reason": null,
@@ -1114,9 +890,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -1154,6 +930,106 @@
         "candidates": [],
         "carried_from": null,
         "reason": "absent-from-feed",
+        "last_seen": null,
+        "last_value": null,
+        "revision_day": null
+      }
+    },
+    {
+      "id": "cline-pass/kimi-k3.1-pro",
+      "slug": "kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "catalog_name": "Kimi K3.1 Pro",
+      "description": "Frontier model from Moonshot AI for complex reasoning, coding, and agentic workflows",
+      "free": false,
+      "family": "kimi",
+      "context_window": 770000,
+      "openrouter_id": "moonshotai/kimi-k3.1-pro",
+      "rates": {
+        "input": {
+          "usd_per_mtok": 2.0,
+          "provenance": "reference",
+          "source_url": "https://docs.cline.bot/getting-started/clinepass",
+          "retrieved_at": "2026-11-06"
+        },
+        "output": {
+          "usd_per_mtok": 10.0,
+          "provenance": "reference",
+          "source_url": "https://docs.cline.bot/getting-started/clinepass",
+          "retrieved_at": "2026-11-06"
+        },
+        "cache_read": {
+          "usd_per_mtok": 0.2,
+          "provenance": "reference",
+          "source_url": "https://docs.cline.bot/getting-started/clinepass",
+          "retrieved_at": "2026-11-06"
+        },
+        "cache_write": {
+          "usd_per_mtok": 2.0,
+          "provenance": "reference",
+          "source_url": "https://docs.cline.bot/getting-started/clinepass",
+          "retrieved_at": "2026-11-06"
+        },
+        "catalog_free": false,
+        "fit": {
+          "status": "rejected",
+          "reason": "1 usable ClinePass rows in the window, minimum is 12",
+          "rates": {
+            "input": null,
+            "output": null,
+            "cache_read": null
+          },
+          "rows": 1,
+          "rows_in_window": 1,
+          "dropped_rows": 0,
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
+          "change_point": null,
+          "condition_number": null,
+          "rms_residual_usd": null,
+          "allowed_rms_residual_usd": null,
+          "median_relative_error": null,
+          "p90_relative_error": null,
+          "total_reconciliation_error": null
+        },
+        "reference_source": {
+          "source_name": "Cline ClinePass reference pricing",
+          "source_url": "https://docs.cline.bot/getting-started/clinepass",
+          "retrieved_at": "2026-11-06"
+        }
+      },
+      "quality": {
+        "intelligence_index": 47.0,
+        "coding_index": null,
+        "coding_index_display_only": true,
+        "aa_name": "Kimi K3.1 Pro",
+        "aa_slug": "kimi-k3-1-pro",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
+        "fresh": true
+      },
+      "cost_usd": {
+        "planning": 0.2,
+        "execution": 0.35
+      },
+      "efficiency": {
+        "planning": 43.63268674069976,
+        "execution": 41.52519225597773
+      },
+      "pareto": {
+        "planning": true,
+        "execution": true
+      },
+      "blended_input_output_usd_per_mtok": 3.6,
+      "observed_blended_usd_per_mtok": 9.759124,
+      "observed_rows": 1,
+      "priced": true,
+      "quality_evidence": {
+        "via": "exact",
+        "key": "kimi-k3.1-pro",
+        "candidates": [],
+        "carried_from": null,
+        "reason": null,
         "last_seen": null,
         "last_value": null,
         "revision_day": null
@@ -1206,9 +1082,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -1229,7 +1105,7 @@
         "coding_index_display_only": true,
         "aa_name": "Qwen3.8 Max (0902)",
         "aa_slug": "qwen3-8-max",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -1237,12 +1113,12 @@
         "execution": 0.288
       },
       "efficiency": {
-        "planning": 29.7989579547586,
-        "execution": 26.938605134498438
+        "planning": 31.933446227203124,
+        "execution": 30.77548113909786
       },
       "pareto": {
-        "planning": false,
-        "execution": false
+        "planning": true,
+        "execution": true
       },
       "blended_input_output_usd_per_mtok": 2.8000000000000003,
       "observed_blended_usd_per_mtok": 5.033019,
@@ -1308,9 +1184,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-11-08",
-          "window_requested_start": "2026-11-08",
-          "window_end": "2026-12-07",
+          "window_start": "2026-11-10",
+          "window_requested_start": "2026-11-10",
+          "window_end": "2026-12-09",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -1331,7 +1207,7 @@
         "coding_index_display_only": true,
         "aa_name": "MiniMax-M3.1-Flash",
         "aa_slug": "minimax-m3-1-flash",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -1339,12 +1215,12 @@
         "execution": 0.024
       },
       "efficiency": {
-        "planning": 42.78449760767482,
-        "execution": 50.61830514026769
+        "planning": 44.91898588011935,
+        "execution": 54.45518114486711
       },
       "pareto": {
-        "planning": false,
-        "execution": false
+        "planning": true,
+        "execution": true
       },
       "blended_input_output_usd_per_mtok": 0.24,
       "observed_blended_usd_per_mtok": 0.104072,
@@ -1402,7 +1278,7 @@
         "coding_index_display_only": true,
         "aa_name": "Nemotron 3.5 Super VL",
         "aa_slug": "nemotron-3-5-super-vl",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -1473,7 +1349,7 @@
         "coding_index_display_only": true,
         "aa_name": "Nemotron 3.5 Lightning",
         "aa_slug": "nemotron-3-5-lightning",
-        "retrieved_at": "2026-12-07T15:12:19.139827+01:00",
+        "retrieved_at": "2026-12-09T18:21:35.595908+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -1508,10 +1384,12 @@
     "has_previous": true,
     "first_run": false,
     "catalog_added": [],
-    "catalog_removed": [],
+    "catalog_removed": [
+      "cline-pass/muse-spark-1.3-contributor"
+    ],
     "quality_changed": {},
     "rate_changed": {},
     "observed_blend_changed": {}
   },
-  "summary": "This is not the first run, and prior data exists. No catalog items were added or removed. No changes were recorded for observed blend, quality, or rate metrics."
+  "summary": "Compared with the prior report, no catalog additions occurred. One catalog removal was recorded: `cline-pass/muse-spark-1.3-contributor`. No observed blend, quality, or rate changes were recorded."
 }
