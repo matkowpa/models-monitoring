@@ -2,6 +2,21 @@
   "version": 1,
   "entries": [
     {
+      "date": "2026-12-16",
+      "generated_at": "2026-12-16T15:51:43.609084+01:00",
+      "mode": "live",
+      "narrative_model": "cline-pass/deepseek-v4.1-flash-1017",
+      "report": "2026-12-16.html",
+      "snapshot": "2026-12-16.json",
+      "counts": {
+        "catalog_added": 0,
+        "catalog_removed": 0,
+        "quality_changed": 0,
+        "rate_changed": 0,
+        "observed_blend_changed": 0
+      }
+    },
+    {
       "date": "2026-12-14",
       "generated_at": "2026-12-14T21:00:18.239085+01:00",
       "mode": "live",
@@ -373,21 +388,6 @@
         "catalog_removed": 5,
         "quality_changed": 0,
         "rate_changed": 1,
-        "observed_blend_changed": 3
-      }
-    },
-    {
-      "date": "2026-10-14",
-      "generated_at": "2026-10-14T11:02:03.893815+02:00",
-      "mode": "live",
-      "narrative_model": "cline-pass/glm-5.3-flash",
-      "report": "2026-10-14.html",
-      "snapshot": "2026-10-14.json",
-      "counts": {
-        "catalog_added": 0,
-        "catalog_removed": 0,
-        "quality_changed": 0,
-        "rate_changed": 0,
         "observed_blend_changed": 3
       }
     }
