@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "report": {
-    "generated_at": "2026-12-30T12:15:37.146072+01:00",
-    "date": "2026-12-30",
-    "weekday": "Wednesday",
+    "generated_at": "2027-01-01T12:50:32.991885+01:00",
+    "date": "2027-01-01",
+    "weekday": "Friday",
     "timezone": "Europe/Warsaw",
     "mode": "live",
     "title": "ClinePass Models Monitoring",
@@ -14,24 +14,28 @@
       "model_count": 10
     },
     "narrative": {
-      "summary": "This week, no catalog additions or removals and no rate changes were recorded. One quality change occurred: DeepSeek V4.1 Flash 1214 (`cline-pass/deepseek-v4.1-flash-1214`) decreased from 40.0 to 25.0. No observed blend changes were reported.",
-      "model": "cline-pass/deepseek-v4.1-flash-1017",
-      "source": "narrative"
+      "summary": "No catalog, quality, or billing-rate changes against the preceding snapshot.",
+      "model": null,
+      "source": "deterministic",
+      "attempts": [
+        "cline-pass/deepseek-v4.1-flash-1017: HTTP 403 from https://api.cline.bot/api/v1/chat/completions",
+        "cline-pass/glm-5.3-flash: HTTP 403 from https://api.cline.bot/api/v1/chat/completions"
+      ]
     },
     "rate_window": {
       "days": 30,
-      "end": "2026-12-30",
-      "start": "2026-12-01"
+      "end": "2027-01-01",
+      "start": "2026-12-03"
     },
     "money_scales": {
       "cost_usd": 100000000,
       "credit_usd": 1000000
     },
     "warnings": [
-      "the reference rate table was published 54 days ago (2026-11-06); catalog entries added since then have no fallback rate and are published without a price unless their own fit is estimable",
+      "the reference rate table was published 56 days ago (2026-11-06); catalog entries added since then have no fallback rate and are published without a price unless their own fit is estimable",
       "1 catalog model(s) have no reference rate entry: deepseek-v4.1-flash-1214; they are priced only when their own usage fit is accepted"
     ],
-    "previous_snapshot": "2026-12-28.json"
+    "previous_snapshot": "2026-12-30.json"
   },
   "account": {
     "user_id": "usr-01M0Z0Z010FD0Z4PV8ANKR8HSR",
@@ -39,72 +43,10 @@
       "userId": "usr-01M0Z0Z010FD0Z4PV8ANKR8HSR",
       "balance": 3868340
     },
-    "plan": {
-      "planHistoryId": "iph-01M8PGV8T0DHW3Q94KFKVXQJC0",
-      "userId": "usr-01M0Z0Z010FD0Z4PV8ANKR8HSR",
-      "plan": {
-        "id": "pln-01KSJCW4BF730CP27KRA82CFDN",
-        "name": "Cline Pass (Monthly)[Internal]",
-        "displayName": "Cline Pass (Monthly)",
-        "description": "Cline Pass brings agentic coding to programmers around the world. Offering generous limits and reliable access to the most capable open-source models, so you can build with powerful agents without worrying about cost or availability.",
-        "type": "individual",
-        "interval": "Monthly",
-        "pricePerSeatCents": 999,
-        "priceId": "price_1Tk52FJvJ1E14BGMhDWMHlmv",
-        "maxSeats": 1000000,
-        "features": {
-          "fee_dollars": 0.61,
-          "free_seats": 0,
-          "included": [
-            "Low cost subscription pricing",
-            "Generous limits and reliable access",
-            "Built for as many programmers as possible",
-            "Includes DeepSeek V4.1 Flash 1017, Muse Spark 1.3 Contributor, GLM-5.3, Kimi K3, Qwen3.8 Max, DeepSeek V4 Pro, GLM-5.3-Flash, MiniMax-M3"
-          ]
-        },
-        "entitlements": {
-          "cline_pass": {
-            "enabled": true,
-            "inferenceCapThreshold": {
-              "last5HoursUsageCostUSDPerUser": 1000000000,
-              "last7daysUsageCostUSDPerUser": 2500000000,
-              "last30daysUsageCostUSDPerUser": 5000000000
-            },
-            "refundCap": 2500000000
-          }
-        },
-        "isActive": false,
-        "createdAt": "2026-05-26T09:34:05.877169Z",
-        "updatedAt": "2026-12-18T00:28:39.456255Z"
-      },
-      "subscriptionId": "sub_1UAVcqJvJ1E14BGMzjC43zJc",
-      "currentPeriodStart": "2026-11-30T13:51:44Z",
-      "currentPeriodEnd": "2026-12-31T13:51:44Z",
-      "cancelAt": "2026-12-31T13:51:44Z",
-      "canceledAt": "2026-12-16T16:30:58Z",
-      "canceledBy": "usr-01K346SP97SY27VQMZSHAAEK5B"
-    },
-    "usage_limits": {
-      "limits": [
-        {
-          "type": "five_hour",
-          "percentUsed": 0,
-          "resetsAt": "2026-12-30T11:28:36.494397754Z"
-        },
-        {
-          "type": "weekly",
-          "percentUsed": 0,
-          "resetsAt": "2027-01-02T18:49:26.495270914Z"
-        },
-        {
-          "type": "monthly",
-          "percentUsed": 0,
-          "resetsAt": "2027-01-29T06:55:11.496092624Z"
-        }
-      ]
-    },
+    "plan": null,
+    "usage_limits": null,
     "balance_usd": 3.86834,
-    "plan_name": "Cline Pass (Monthly)"
+    "plan_name": null
   },
   "reference_rates": {
     "source_name": "Cline ClinePass reference pricing",
@@ -116,7 +58,7 @@
   "observation": {
     "rows_total": 2400,
     "rows_dropped": 0,
-    "rows_in_window": 2371,
+    "rows_in_window": 2318,
     "pages": 12,
     "rows_fetched": 2400,
     "paging_stopped_at_window_start": true,
@@ -453,9 +395,9 @@
           "rows": 0,
           "rows_in_window": 0,
           "dropped_rows": 0,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -476,7 +418,7 @@
         "coding_index_display_only": true,
         "aa_name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
         "aa_slug": "deepseek-v4-1-flash-non-reasoning",
-        "retrieved_at": "2026-12-30T12:15:37.146072+01:00",
+        "retrieved_at": "2027-01-01T12:50:32.991885+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -563,9 +505,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -655,9 +597,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -678,7 +620,7 @@
         "coding_index_display_only": true,
         "aa_name": "Kimi K3.1 Pro (Max)",
         "aa_slug": "kimi-k3-1-pro",
-        "retrieved_at": "2026-12-30T12:15:37.146072+01:00",
+        "retrieved_at": "2027-01-01T12:50:32.991885+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -755,9 +697,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -858,9 +800,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -958,9 +900,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -1026,8 +968,8 @@
         "input": {
           "usd_per_mtok": 0.15,
           "provenance": "measured",
-          "window_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "rows": 68,
           "rms_residual_usd": 0.0,
           "median_relative_error": 0.0,
@@ -1036,8 +978,8 @@
         "output": {
           "usd_per_mtok": 0.499998,
           "provenance": "measured",
-          "window_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "rows": 68,
           "rms_residual_usd": 0.0,
           "median_relative_error": 0.0,
@@ -1046,8 +988,8 @@
         "cache_read": {
           "usd_per_mtok": 0.03,
           "provenance": "measured",
-          "window_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "rows": 68,
           "rms_residual_usd": 0.0,
           "median_relative_error": 0.0,
@@ -1070,9 +1012,9 @@
           "rows": 68,
           "rows_in_window": 68,
           "dropped_rows": 0,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
           "condition_number": 1.952,
           "rms_residual_usd": 0.0,
@@ -1093,7 +1035,7 @@
         "coding_index_display_only": true,
         "aa_name": "GLM-5.3-Flash (Max)",
         "aa_slug": "glm-5-3-flash",
-        "retrieved_at": "2026-12-30T12:15:37.146072+01:00",
+        "retrieved_at": "2027-01-01T12:50:32.991885+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -1137,32 +1079,32 @@
         "input": {
           "usd_per_mtok": 0.3,
           "provenance": "measured-credits",
-          "window_start": "2026-12-01",
-          "window_end": "2026-12-30",
-          "rows": 2031,
+          "window_start": "2026-12-03",
+          "window_end": "2027-01-01",
+          "rows": 1978,
           "rms_residual_usd": 0.0,
-          "median_relative_error": 1e-05,
-          "condition_number": 1.735
+          "median_relative_error": 1.3e-05,
+          "condition_number": 1.725
         },
         "output": {
           "usd_per_mtok": 1.199999,
           "provenance": "measured-credits",
-          "window_start": "2026-12-01",
-          "window_end": "2026-12-30",
-          "rows": 2031,
+          "window_start": "2026-12-03",
+          "window_end": "2027-01-01",
+          "rows": 1978,
           "rms_residual_usd": 0.0,
-          "median_relative_error": 1e-05,
-          "condition_number": 1.735
+          "median_relative_error": 1.3e-05,
+          "condition_number": 1.725
         },
         "cache_read": {
           "usd_per_mtok": 0.006,
           "provenance": "measured-credits",
-          "window_start": "2026-12-01",
-          "window_end": "2026-12-30",
-          "rows": 2031,
+          "window_start": "2026-12-03",
+          "window_end": "2027-01-01",
+          "rows": 1978,
           "rms_residual_usd": 0.0,
-          "median_relative_error": 1e-05,
-          "condition_number": 1.735
+          "median_relative_error": 1.3e-05,
+          "condition_number": 1.725
         },
         "cache_write": {
           "usd_per_mtok": 0.3,
@@ -1178,18 +1120,18 @@
             "output": 1.199999,
             "cache_read": 0.006
           },
-          "rows": 2031,
-          "rows_in_window": 2037,
+          "rows": 1978,
+          "rows_in_window": 1984,
           "dropped_rows": 6,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
-          "condition_number": 1.735,
+          "condition_number": 1.725,
           "rms_residual_usd": 0.0,
           "allowed_rms_residual_usd": null,
-          "median_relative_error": 1e-05,
-          "p90_relative_error": 3.4e-05,
+          "median_relative_error": 1.3e-05,
+          "p90_relative_error": 3.3e-05,
           "total_reconciliation_error": 3e-06
         },
         "reference_source": {
@@ -1205,18 +1147,18 @@
             "output": 1.199999,
             "cache_read": 0.006
           },
-          "rows": 2031,
-          "rows_in_window": 2037,
+          "rows": 1978,
+          "rows_in_window": 1984,
           "dropped_rows": 6,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
-          "condition_number": 1.735,
+          "condition_number": 1.725,
           "rms_residual_usd": 0.0,
           "allowed_rms_residual_usd": null,
-          "median_relative_error": 1e-05,
-          "p90_relative_error": 3.4e-05,
+          "median_relative_error": 1.3e-05,
+          "p90_relative_error": 3.3e-05,
           "total_reconciliation_error": 3e-06
         }
       },
@@ -1226,7 +1168,7 @@
         "coding_index_display_only": true,
         "aa_name": "DeepSeek V4.1 Flash 1017 (Max)",
         "aa_slug": "deepseek-v4-1-flash-1017",
-        "retrieved_at": "2026-12-30T12:15:37.146072+01:00",
+        "retrieved_at": "2027-01-01T12:50:32.991885+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -1302,9 +1244,9 @@
           "rows": 1,
           "rows_in_window": 1,
           "dropped_rows": 0,
-          "window_start": "2026-12-01",
-          "window_requested_start": "2026-12-01",
-          "window_end": "2026-12-30",
+          "window_start": "2026-12-03",
+          "window_requested_start": "2026-12-03",
+          "window_end": "2027-01-01",
           "change_point": null,
           "condition_number": null,
           "rms_residual_usd": null,
@@ -1397,7 +1339,7 @@
         "coding_index_display_only": true,
         "aa_name": "Nemotron 3.5 Super VL",
         "aa_slug": "nemotron-3-5-super-vl",
-        "retrieved_at": "2026-12-30T12:15:37.146072+01:00",
+        "retrieved_at": "2027-01-01T12:50:32.991885+01:00",
         "fresh": true
       },
       "cost_usd": {
@@ -1433,15 +1375,9 @@
     "first_run": false,
     "catalog_added": [],
     "catalog_removed": [],
-    "quality_changed": {
-      "cline-pass/deepseek-v4.1-flash-1214": {
-        "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-        "from": 40.0,
-        "to": 25.0
-      }
-    },
+    "quality_changed": {},
     "rate_changed": {},
     "observed_blend_changed": {}
   },
-  "summary": "This week, no catalog additions or removals and no rate changes were recorded. One quality change occurred: DeepSeek V4.1 Flash 1214 (`cline-pass/deepseek-v4.1-flash-1214`) decreased from 40.0 to 25.0. No observed blend changes were reported."
+  "summary": "No catalog, quality, or billing-rate changes against the preceding snapshot."
 }
